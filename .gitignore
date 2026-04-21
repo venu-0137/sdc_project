@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# MongoDB local data
+mongodb_data/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Frontend build output
+frontend-v2/dist/
+
+# Large Model Files (ignored so they don't push to GitHub, but kept locally so the app works)
+neurotalk_model_updated/model.safetensors
+neurotalk_model_updated/training_args.bin
+*.safetensors
